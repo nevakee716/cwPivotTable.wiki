@@ -1,11 +1,11 @@
 | **Name** | **Pivot Table** | **Version** | 
 | --- | --- | --- |
-| **Updated by** | Mathias PFAUWADEL | 1.0 |
+| **Updated by** | Mathias PFAUWADEL | 2.0 |
 
 
 ## Patch Notes
 
-* 1.0 : 1st version working
+* 2.0 : 1st version working
 
 ## To be Done
 
