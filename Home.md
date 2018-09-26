@@ -27,7 +27,7 @@ The Custom Display String is not compatible yet
 
 ## Node setup
 
-<img src="https://raw.githubusercontent.com/nevakee716/cwGantt/master/screen/2.jpg" alt="Drawing" style="width: 95%;"/>
+<img src="https://raw.githubusercontent.com/nevakee716/cwPivotTable/master/screen/2.jpg" alt="Drawing" style="width: 95%;"/>
 
 ## Options in the evolve Designer
 
