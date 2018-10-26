@@ -38,16 +38,16 @@ Describe your configuration in a json object, then mimify it on https://www.clea
 Here is an exemple of a json configuration.
 
 ```
-        {
-            complementaryNode : [],
-            hiddenNodes : [],
-            cardinalNodes : [],
-            cols : [],
-            rows : [],
-            rendererName : "Table",
-            hiddenAttributes : [],
-            aggregatorName : "Count"
-        };
+{
+            "complementaryNode" : [],
+            "hiddenNodes" : [],
+            "cardinalNodes" : [],
+            "cols" : [],
+            "rows" : [],
+            "rendererName" : "Table",
+            "hiddenAttributes" : [],
+            "aggregatorName" : "Count"
+}
 ```
 
 
