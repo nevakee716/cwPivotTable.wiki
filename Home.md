@@ -46,7 +46,9 @@ Here is an exemple of a json configuration.
             "rows" : [],
             "rendererName" : "Table",
             "hiddenAttributes" : [],
-            "aggregatorName" : "Count"
+            "aggregatorName" : "Count",
+            "enableEdit" : true,
+            "loadFirstPivot" : true
 }
 ```
 
