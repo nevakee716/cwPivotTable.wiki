@@ -91,7 +91,7 @@ Put the initial aggregator by default it's count
 You can load Pivot Table Analysis (cols,rows, aggregator, filters ...)
 Contributor only can save or create a pivot Table. 
 
-<img src="https://raw.githubusercontent.com/nevakee716/cwPivotTable/master/screen/pivotEdit.jpg" alt="Drawing" style="width: 95%;"/>
+<img src="https://raw.githubusercontent.com/nevakee716/cwPivotTable/master/screen/pivotEdit1.jpg" alt="Drawing" style="width: 95%;"/>
 
 When you create a new Pivot Table Analysis, it will create a new object and associate it with the object of your objectPage.
 
