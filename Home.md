@@ -1,10 +1,11 @@
 | **Name** | **Pivot Table** | **Version** | 
 | --- | --- | --- |
-| **Updated by** | Mathias PFAUWADEL | 2.0 |
+| **Updated by** | Mathias PFAUWADEL | 3.0 |
 
 
 ## Patch Notes
 
+* 3.0 : Enable Saving
 * 2.0 : 1st version working
 
 ## To be Done
