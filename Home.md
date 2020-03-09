@@ -52,9 +52,10 @@ Here is an exemple of a json configuration.
             "cardinalNodes" : [],
             "cols" : [],
             "rows" : [],
+            "aggregatorName" : "Count",
+            "vals" : [],
             "rendererName" : "Table",
             "hiddenAttributes" : [],
-            "aggregatorName" : "Count",
             "enableEdit" : true,
             "loadFirstPivot" : true,
             "currentDate" : {
@@ -99,7 +100,11 @@ If you want to hide some Attribute put their label in the option
 ### Aggregator Name
 
 Put the initial aggregator by default it's count
-         
+      
+### Values
+
+Values use for the aggregators
+   
 ### Hidden From Drag Drop
 
 Allow you to hide some property from the pivot table (these element can still be use for data deriver)
