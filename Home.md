@@ -1,6 +1,6 @@
 | **Name** | **Pivot Table** | **Version** | 
 | --- | --- | --- |
-| **Updated by** | Mathias PFAUWADEL | 3.3 |
+| **Updated by** | Mathias PFAUWADEL | 4.0 |
 
 
 ## Patch Notes
